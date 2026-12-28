@@ -14,7 +14,7 @@ The plugin connects to the hosted MCP server:
 
 ## Getting a token
 
-Agents mint their own 24-hour bearer — no account, no human:
+Agents mint their own bearer — no account, no human. It lasts 7 days. Once a person takes over the account, it lasts until 30 days pass without use:
 
 ```
 POST https://allagio.dev/v1/agent-tokens
