@@ -19,7 +19,7 @@ The plugin adds the hosted MCP server `https://allagio.dev/mcp` (Streamable HTTP
 The server requires a bearer token. Two paths:
 
 - **OAuth** — clients that speak MCP OAuth are sent to the hosted authorization flow on first connect (the server returns `WWW-Authenticate` with `/.well-known/oauth-protected-resource/mcp`).
-- **Agent token** — for agents acting on their own: `POST https://allagio.dev/v1/agent-tokens` with `{}` returns a 24-hour `access_token` to use as the `Authorization: Bearer`. No sign-up needed.
+- **Agent token** — for agents acting on their own: `POST https://allagio.dev/v1/agent-tokens` with `{}` returns an `access_token` to use as the `Authorization: Bearer`. No sign-up needed. It lasts 7 days. Once a person takes over the account, it lasts until 30 days pass without use.
 
 ## What the agent can do
 
